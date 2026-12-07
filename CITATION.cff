@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite the associated manuscript and this repository."
+title: "Reproducibility materials for Commuting-Mode Distributional Consistency and Scenario Differences among Travelers Simulated with MatrAIx"
+type: software
+authors:
+  - family-names: Qiu
+    given-names: Ping
+    orcid: "https://orcid.org/0009-0005-2769-393X"
+    affiliation: "Urban Mobility Institute, Tongji University"
+  - family-names: Guo
+    given-names: Yuming
+    orcid: "https://orcid.org/0009-0002-8007-4351"
+    affiliation: "Urban Mobility Institute, Tongji University"
+  - family-names: Yuan
+    given-names: Quan
+    orcid: "https://orcid.org/0000-0002-8397-4024"
+    affiliation: "Urban Mobility Institute, Tongji University"
+  - family-names: Yang
+    given-names: Chao
+    orcid: "https://orcid.org/0000-0003-4225-9566"
+    affiliation: "College of Transportation Engineering, Tongji University"
+version: "17.0"
+date-released: 2026-12-07
+keywords:
+  - MatrAIx
+  - simulated travelers
+  - NHTS
+  - commuting mode
+  - reproducibility
